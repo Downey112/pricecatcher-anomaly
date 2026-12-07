@@ -1,0 +1,8 @@
+week,state,district,premise_code,premise,premise_type,item_code,item,unit,price,ref_price,ratio_to_ref,peer_count,score,p_value,likely_cause
+2026-11-30,Melaka,Melaka Tengah,3,JUSCO AYER KEROH,Pasar Raya / Supermarket,109,LOBAK MERAH,1kg,6.1,1.99,3.07,5,56.007706,2.4999875000624998e-05,pack/unit mismatch?
+2026-11-30,Perak,Kinta,14807,AEON KINTA CITY,Pasar Raya / Supermarket,869,BIJI SAWI,100 g,2.8,0.89,3.15,9,57.30766,2.4999875000624998e-05,persistent premium
+2026-11-30,Perak,Kinta,18095,AEON BIG FALIM,Pasar Raya / Supermarket,869,BIJI SAWI,100 g,2.6,0.89,2.92,9,53.60226,3.9999800000999996e-05,pack/unit mismatch?
+2026-11-30,Perak,Manjung,16087,AEON CO. (M) BHD SERI MANJUNG STORE,Hypermarket,1927,CILI AKAR MERAH,1kg,21.0,7.99,2.63,9,48.316586,5.4999725001374995e-05,persistent premium
+2026-11-30,Perak,"Larut, Matang & Selama",17167,AEON CO.(M) BHD.,Hypermarket,1927,CILI AKAR MERAH,1kg,22.0,7.99,2.75,9,50.642586,5.4999725001374995e-05,persistent premium
+2026-11-30,Kelantan,Kota Bharu,17637,AEON MALL KOTA BHARU,Hypermarket,109,LOBAK MERAH,1kg,4.9,1.99,2.46,7,45.055027,7.999960000199999e-05,persistent premium
+2026-11-30,Perak,Kinta,14807,AEON KINTA CITY,Pasar Raya / Supermarket,97,KACANG BUNCIS,1kg,24.0,9.99,2.4,11,43.823463,9.999950000249999e-05,persistent premium
